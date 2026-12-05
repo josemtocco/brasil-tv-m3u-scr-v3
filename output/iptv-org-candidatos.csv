@@ -82,7 +82,7 @@ scr-parauna-go-5216403,Paraúna,Goiás,5216403,retransmissora,88,TV Parana Turis
 scr-petrolina-de-goias-go-5216809,Petrolina de Goiás,Goiás,5216809,retransmissora,82,TV+Pet,TVPlusPet.br@SD,stmv5.samcast.com.br,https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8
 scr-sao-francisco-de-goias-go-5219902,São Francisco de Goiás,Goiás,5219902,retransmissora,88,NCIS,NCIS.us@BR,jmp2.uk,https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8
 universitaria-tv-ufop-mg-ouro-preto,TV UFOP,MG,Ouro Preto,universitaria,88,TV UFOP (1080p),TVUFOP.br@HD,app.tvufop.com.br,https://app.tvufop.com.br/hls/tvufop.m3u8
-scr-brejo-ma-2102101,Brejo,Maranhão,2102101,digital_geradora,88,TV Mega Brejo (1080i),TVMegaBrejo.br@HD,video11.logicahost.com.br,https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8
+scr-brejo-ma-2102101,Brejo,Maranhão,2102101,digital_geradora,88,TV Mega Brejo HD (1080i),TVMegaBrejo.br@HD,video11.logicahost.com.br,https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8
 scr-sao-francisco-do-brejao-ma-2110856,São Francisco do Brejão,Maranhão,2110856,retransmissora,88,NCIS,NCIS.us@BR,jmp2.uk,https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8
 scr-sao-francisco-do-maranhao-ma-2110906,São Francisco do Maranhão,Maranhão,2110906,retransmissora_digital,88,NCIS,NCIS.us@BR,jmp2.uk,https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8
 scr-cuiaba-mt-5103403,Cuiabá,Mato Grosso,5103403,comercial_publica_educativa,88,SBT Cuiaba (818p),SBTCuiaba.br@SD,video09.logicahost.com.br,https://video09.logicahost.com.br/sbtcuiaba/sbtcuiaba/playlist.m3u8
@@ -157,7 +157,7 @@ scr-maraba-pa-1504208,Marabá,Pará,1504208,comercial_publica_educativa,88,TV Ca
 scr-sao-francisco-do-para-pa-1507409,São Francisco do Pará,Pará,1507409,retransmissora_digital,88,NCIS,NCIS.us@BR,jmp2.uk,https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8
 scr-belem-de-sao-francisco-pe-2601607,Belém de São Francisco,Pernambuco,2601607,retransmissora_digital,88,NCIS,NCIS.us@BR,jmp2.uk,https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8
 scr-belem-do-sao-francisco-pe-2601607,Belém do São Francisco,Pernambuco,2601607,retransmissora,88,NCIS,NCIS.us@BR,jmp2.uk,https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8
-scr-brejao-pe-2602407,Brejão,Pernambuco,2602407,retransmissora,88,TV Mega Brejo (1080i),TVMegaBrejo.br@HD,video11.logicahost.com.br,https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8
+scr-brejao-pe-2602407,Brejão,Pernambuco,2602407,retransmissora,88,TV Mega Brejo HD (1080i),TVMegaBrejo.br@HD,video11.logicahost.com.br,https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8
 scr-itapetim-pe-2607703,Itapetim,Pernambuco,2607703,retransmissora,82,TV+Pet,TVPlusPet.br@SD,stmv5.samcast.com.br,https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8
 scr-petrolandia-pe-2611002,Petrolândia,Pernambuco,2611002,retransmissora,82,TV+Pet,TVPlusPet.br@SD,stmv5.samcast.com.br,https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8
 scr-petrolina-pe-2611101,Petrolina,Pernambuco,2611101,comercial_publica_educativa,82,TV+Pet,TVPlusPet.br@SD,stmv5.samcast.com.br,https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8
