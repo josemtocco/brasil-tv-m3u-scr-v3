@@ -592,9 +592,9 @@
     "idEstacaoPrincipal",
     "redeNacional"
   ],
-  "registros_scr_total": 51663,
-  "registros_tv_filtrados": 38873,
+  "registros_scr_total": 51664,
+  "registros_tv_filtrados": 38874,
   "emissoras_novas": 0,
-  "emissoras_enriquecidas": 0,
-  "data_utc": "2026-12-11"
+  "emissoras_enriquecidas": 5,
+  "data_utc": "2026-12-13"
 }
