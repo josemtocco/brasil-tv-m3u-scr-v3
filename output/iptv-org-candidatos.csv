@@ -69,7 +69,7 @@ scr-iuna-es-3203007,Iúna,Espírito Santo,3203007,retransmissora,88,Discovery Ch
 scr-iuna-es-3203007,Iúna,Espírito Santo,3203007,retransmissora,88,Discovery Kids Latin America Brazil (720p),DiscoveryKidsLatinAmerica.us@Brazil,streaming.sattvgo.com.br,https://streaming.sattvgo.com.br/DISCOVERY_KIDS_HD/playlist.m3u8
 scr-iuna-es-3203007,Iúna,Espírito Santo,3203007,retransmissora,88,Discovery Science Latin America Brazil (720p),DiscoveryScienceLatinAmerica.us@Brazil,streaming.sattvgo.com.br,https://streaming.sattvgo.com.br/DISCOVERY_SCIENCE_HD/playlist.m3u8
 scr-iuna-es-3203007,Iúna,Espírito Santo,3203007,retransmissora,88,Discovery Turbo Latin America Brazil (720p),DiscoveryTurboLatinAmerica.us@Brazil,streaming.sattvgo.com.br,https://streaming.sattvgo.com.br/DISCOVERY_TURBO_HD/playlist.m3u8
-scr-iuna-es-3203007,Iúna,Espírito Santo,3203007,retransmissora,88,HGTV Latin America Brazil (720p),HGTVLatinAmerica.us@Brazil,streaming.sattvgo.com.br,https://streaming.sattvgo.com.br/HGTV_HD/playlist.m3u8
+scr-iuna-es-3203007,Iúna,Espírito Santo,3203007,retransmissora,88,DreamWorks Channel Latin America Brazil (720p),DreamWorksChannelLatinAmerica.us@Brazil,cdn-6.nxplay.com.br,https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8
 universitaria-tv-ufg-go-goiania,TV UFG,GO,Goiânia,universitaria,88,TV UFG (720p) [Not 24/7],TVUFG.br@SD,flash.softhost.com.br:1935,http://flash.softhost.com.br:1935/ufg/tvufgweb/playlist.m3u8
 scr-apore-go-5201504,Aporé,Goiás,5201504,retransmissora,88,FIFA+ Portuguese (720p),FIFAPlus.uk@Portuguese,e3be9ac5.wurl.com,https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8
 scr-edeia-go-5207402,Edéia,Goiás,5207402,retransmissora,88,Pluto TV Cine Comedia (United States) BR,PlutoTVCineComedia.us@BR,jmp2.uk,https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8
@@ -167,6 +167,7 @@ universitaria-tv-puc-rio-rj-rio-de-janeiro,TV PUC-Rio,RJ,Rio de Janeiro,universi
 scr-acu-rn-2400208,Açu,Rio Grande do Norte,2400208,digital_geradora,88,Canal Saude,CanalSaude.br@SD,eitv7.cdn.broadpeak.io,https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8
 scr-acu-rn-2400208,Açu,Rio Grande do Norte,2400208,digital_geradora,88,Pluto TV Cine Comedia (United States) BR,PlutoTVCineComedia.us@BR,jmp2.uk,https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8
 scr-acu-rn-2400208,Açu,Rio Grande do Norte,2400208,digital_geradora,88,Pluto TV Historia (United States),PlutoTVHistoria.us@BR,jmp2.uk,https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8
+scr-acu-rn-2400208,Açu,Rio Grande do Norte,2400208,digital_geradora,88,RecordTV Sao Paulo (720p),RecordTVSaoPaulo.br@SD,cdn-6.nxplay.com.br,https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
 scr-acu-rn-2400208,Açu,Rio Grande do Norte,2400208,digital_geradora,88,TV Assembleia Piaui,TVAssembleiaPiaui.br@SD,stmv1.srvstm.com,https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8
 scr-acu-rn-2400208,Açu,Rio Grande do Norte,2400208,digital_geradora,88,TV Globo Sao Paulo (720p),TVGloboSaoPaulo.br@SD,170.84.165.204,http://170.84.165.204/Globo_HD/index.m3u8
 scr-itau-rn-2404903,Itaú,Rio Grande do Norte,2404903,retransmissora,88,Canal Metropolitano de Noticias,CanalMetropolitanodeNoticias.br@SD,stmv5.samcast.com.br,https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8
