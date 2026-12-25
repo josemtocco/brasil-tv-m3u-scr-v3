@@ -7,12 +7,10 @@ scr-macapa-ap-1600303,Macapá,Amapá,1600303,comercial_publica_educativa,88,TV D
 scr-apui-am-1300144,Apuí,Amazonas,1300144,retransmissora,88,Adrenalina Pura TV Brazil,AdrenalinaPuraTV.us@Brazil,jmp2.uk,https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8
 scr-apui-am-1300144,Apuí,Amazonas,1300144,retransmissora,88,TV Arapuan (720p),TVArapuan.br@SD,5b7f3c45ab7c2.streamlock.net,https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
 scr-maraa-am-1302801,Maraã,Amazonas,1302801,retransmissora,88,TV Camara (Brazil) (1080p),TVCamara.br@SD,stream3.camara.gov.br,https://stream3.camara.gov.br/tv1/manifest.m3u8
-scr-maraa-am-1302801,Maraã,Amazonas,1302801,retransmissora,88,TV Camara 2 (1080p) [Not 24/7],TVCamara2.br@SD,stream3.camara.gov.br,https://stream3.camara.gov.br/tv2/manifest.m3u8
 scr-maraa-am-1302801,Maraã,Amazonas,1302801,retransmissora,88,TV Camara Salvador (288p) [Not 24/7],TVCamaraSalvador.br@SD,596639ebdd89b.streamlock.net,https://596639ebdd89b.streamlock.net/8114/8114/playlist.m3u8
 scr-maraa-am-1302801,Maraã,Amazonas,1302801,retransmissora,88,TV Marajoara (720p),TVMarajoara.br@SD,tv02.zas.media:1936,https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8
 scr-apora-ba-2901908,Aporá,Bahia,2901908,retransmissora,88,FIFA+ Portuguese (720p),FIFAPlus.uk@Portuguese,e3be9ac5.wurl.com,https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8
 scr-caem-ba-2905107,Caém,Bahia,2905107,retransmissora,88,TV Camara (Brazil) (1080p),TVCamara.br@SD,stream3.camara.gov.br,https://stream3.camara.gov.br/tv1/manifest.m3u8
-scr-caem-ba-2905107,Caém,Bahia,2905107,retransmissora,88,TV Camara 2 (1080p) [Not 24/7],TVCamara2.br@SD,stream3.camara.gov.br,https://stream3.camara.gov.br/tv2/manifest.m3u8
 scr-caem-ba-2905107,Caém,Bahia,2905107,retransmissora,88,TV Camara Salvador (288p) [Not 24/7],TVCamaraSalvador.br@SD,596639ebdd89b.streamlock.net,https://596639ebdd89b.streamlock.net/8114/8114/playlist.m3u8
 scr-caravelas-ba-2906907,Caravelas,Bahia,2906907,digital_geradora,88,TV Caravelas (1080p),TVCaravelas.br@SD,video09.logicahost.com.br,https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
 scr-central-ba-2907608,Central,Bahia,2907608,retransmissora,88,Comedy Central Brasil (480p),ComedyCentralBrasil.br@SD,stmv2.srvif.com,https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
@@ -25,7 +23,6 @@ scr-itape-ba-2916203,Itapé,Bahia,2916203,retransmissora,88,TVitape (720p),TVita
 scr-itapetinga-ba-2916401,Itapetinga,Bahia,2916401,digital_geradora,82,TV+Pet,TVPlusPet.br@SD,stmv5.samcast.com.br,https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8
 scr-itiuba-ba-2917003,Itiúba,Bahia,2917003,retransmissora,88,TV 3 Curitiba (720p),TV3Curitiba.br@SD,stmv.webtvninjas.com.br,https://stmv.webtvninjas.com.br/tv3/tv3/playlist.m3u8
 scr-marau-ba-2920700,Maraú,Bahia,2920700,retransmissora,88,TV Camara (Brazil) (1080p),TVCamara.br@SD,stream3.camara.gov.br,https://stream3.camara.gov.br/tv1/manifest.m3u8
-scr-marau-ba-2920700,Maraú,Bahia,2920700,retransmissora,88,TV Camara 2 (1080p) [Not 24/7],TVCamara2.br@SD,stream3.camara.gov.br,https://stream3.camara.gov.br/tv2/manifest.m3u8
 scr-marau-ba-2920700,Maraú,Bahia,2920700,retransmissora,88,TV Camara Salvador (288p) [Not 24/7],TVCamaraSalvador.br@SD,596639ebdd89b.streamlock.net,https://596639ebdd89b.streamlock.net/8114/8114/playlist.m3u8
 scr-marau-ba-2920700,Maraú,Bahia,2920700,retransmissora,88,TV Marajoara (720p),TVMarajoara.br@SD,tv02.zas.media:1936,https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8
 scr-muquem-de-sao-francisco-ba-2922250,Muquém de São Francisco,Bahia,2922250,retransmissora,88,NCIS,NCIS.us@BR,jmp2.uk,https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8
@@ -70,7 +67,6 @@ scr-iuna-es-3203007,Iúna,Espírito Santo,3203007,retransmissora,88,Food Network
 scr-iuna-es-3203007,Iúna,Espírito Santo,3203007,retransmissora,88,History 2 Latin America Brazil (720p),History2LatinAmerica.us@Brazil,45.177.114.114,http://45.177.114.114/HISTORY_2/index.m3u8
 scr-iuna-es-3203007,Iúna,Espírito Santo,3203007,retransmissora,88,Lifetime Latin America Brazil (720p),LifetimeLatinAmerica.us@Brazil,170.83.16.50,http://170.83.16.50/LIFETIME/index.m3u8
 scr-iuna-es-3203007,Iúna,Espírito Santo,3203007,retransmissora,88,Pluto TV Series Criminais,PlutoTVSeriesCriminais.us@BR,jmp2.uk,https://jmp2.uk/plu-6474ab5cdc7a760008745008.m3u8
-universitaria-tv-ufg-go-goiania,TV UFG,GO,Goiânia,universitaria,88,TV UFG (720p) [Not 24/7],TVUFG.br@SD,flash.softhost.com.br:1935,http://flash.softhost.com.br:1935/ufg/tvufgweb/playlist.m3u8
 scr-apore-go-5201504,Aporé,Goiás,5201504,retransmissora,88,FIFA+ Portuguese (720p),FIFAPlus.uk@Portuguese,e3be9ac5.wurl.com,https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8
 scr-edeia-go-5207402,Edéia,Goiás,5207402,retransmissora,88,Pluto TV Cine Comedia (United States) BR,PlutoTVCineComedia.us@BR,jmp2.uk,https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8
 scr-edeia-go-5207402,Edéia,Goiás,5207402,retransmissora,88,Pluto TV Cine Comedia Romantica,PlutoTVCineComediaRomantica.us@BR,jmp2.uk,https://jmp2.uk/plu-62545ed3dab4380007582f7c.m3u8
@@ -101,8 +97,6 @@ scr-capetinga-mg-3112406,Capetinga,Minas Gerais,3112406,retransmissora,82,TV+Pet
 scr-carai-mg-3113008,Caraí,Minas Gerais,3113008,retransmissora,88,TV Caravelas (1080p),TVCaravelas.br@SD,video09.logicahost.com.br,https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
 scr-francisco-badaro-mg-3126505,Francisco Badaró,Minas Gerais,3126505,retransmissora,88,NCIS,NCIS.us@BR,jmp2.uk,https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8
 scr-francisco-sa-mg-3126703,Francisco Sá,Minas Gerais,3126703,retransmissora,88,NCIS,NCIS.us@BR,jmp2.uk,https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8
-scr-fronteira-mg-3127008,Fronteira,Minas Gerais,3127008,retransmissora,88,TV Fronteira (480i),TVFronteira.br@SD,tvfronteira.brasilstream.com.br,https://tvfronteira.brasilstream.com.br/hls/tvfronteira/index.m3u8
-scr-liberdade-mg-3138500,Liberdade,Minas Gerais,3138500,retransmissora,88,TV Liberdade (720p) [Not 24/7],TVLiberdade.br@SD,srv1.paineldevideo.com,https://srv1.paineldevideo.com/liberdaderadioetv/liberdaderadioetv/playlist.m3u8
 scr-mutum-mg-3144003,Mutum,Minas Gerais,3144003,retransmissora,88,SBT Nova Mutum (818p),SBTNovaMutum.br@SD,video09.logicahost.com.br,https://video09.logicahost.com.br/sbtmutum/sbtmutum/playlist.m3u8
 scr-nova-era-mg-3144706,Nova Era,Minas Gerais,3144706,retransmissora,88,Nova Era TV (1080p) [Not 24/7],NovaEraTV.br@SD,wz3.dnip.com.br:1935,http://wz3.dnip.com.br:1935/novaeratv/novaeratv.sdp/live.m3u8
 scr-piau-mg-3150109,Piau,Minas Gerais,3150109,retransmissora,88,TV Assembleia Piaui,TVAssembleiaPiaui.br@SD,stmv1.srvstm.com,https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8
@@ -114,7 +108,6 @@ scr-uba-mg-3169901,Ubá,Minas Gerais,3169901,comercial_publica_educativa,88,Nick
 scr-uba-mg-3169901,Ubá,Minas Gerais,3169901,comercial_publica_educativa,88,Pluto TV Kids Club,PlutoTVKidsClub.us@BR,jmp2.uk,https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8
 scr-uba-mg-3169901,Ubá,Minas Gerais,3169901,comercial_publica_educativa,88,TV Clube (720p),TVClube.br@SD,5c483b9d1019c.streamlock.net,https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8
 scr-unai-mg-3170404,Unaí,Minas Gerais,3170404,comercial_publica_educativa,88,Araruna TV (614p),ArarunaTV.br@SD,video05.logicahost.com.br,https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
-universitaria-tv-fatec-rio-preto-nao-confirmado-nao-confirmado,TV FATEC Rio Preto,Não confirmado,Não confirmado,universitaria,82,TVC-Rio,TVCRio.br@SD,video05.logicahost.com.br,https://video05.logicahost.com.br/comunitariario/comunitariario/playlist.m3u8
 universitaria-tv-lepete-nao-confirmado-nao-confirmado,TV LEPETE,Não confirmado,Não confirmado,universitaria,82,TV+Pet,TVPlusPet.br@SD,stmv5.samcast.com.br,https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8
 universitaria-tv-unisul-nao-confirmado-nao-confirmado,TV UNISUL,Não confirmado,Não confirmado,universitaria,82,Unisul TV (720p),UnisulTV.br@SD,sitetv.brasilstream.com.br,https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=
 universitaria-tv-up-nao-confirmado-nao-confirmado,TV UP,Não confirmado,Não confirmado,universitaria,82,"like Gecko) Chrome/129.0.0.0 Safari/537.36"" group-title=""Undefined"",TV Bahia (1080i)",TVBahia.br@HD,hls1.sua.tv,http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8
@@ -162,7 +155,6 @@ scr-petrolina-pe-2611101,Petrolina,Pernambuco,2611101,comercial_publica_educativ
 scr-francisco-santos-pi-2204204,Francisco Santos,Piauí,2204204,retransmissora_digital,88,NCIS,NCIS.us@BR,jmp2.uk,https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8
 scr-porto-pi-2208502,Porto,Piauí,2208502,retransmissora,88,UniTV Porto Alegre (480p),UniTVPortoAlegre.br@SD,unitvaovivo.ufrgs.br:8080,http://unitvaovivo.ufrgs.br:8080/live.ogg
 scr-uniao-pi-2211100,União,Piauí,2211100,digital_geradora,88,Pluto TV Junior,PlutoTVJunior.us@BR,jmp2.uk,https://jmp2.uk/plu-5f12141b146d760007934ea7.m3u8
-universitaria-tv-puc-rio-rj-rio-de-janeiro,TV PUC-Rio,RJ,Rio de Janeiro,universitaria,82,TVC-Rio,TVCRio.br@SD,video05.logicahost.com.br,https://video05.logicahost.com.br/comunitariario/comunitariario/playlist.m3u8
 scr-acu-rn-2400208,Açu,Rio Grande do Norte,2400208,digital_geradora,88,Canal Saude,CanalSaude.br@SD,eitv7.cdn.broadpeak.io,https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8
 scr-acu-rn-2400208,Açu,Rio Grande do Norte,2400208,digital_geradora,88,Pluto TV Cine Comedia (United States) BR,PlutoTVCineComedia.us@BR,jmp2.uk,https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8
 scr-acu-rn-2400208,Açu,Rio Grande do Norte,2400208,digital_geradora,88,Pluto TV Historia (United States),PlutoTVHistoria.us@BR,jmp2.uk,https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8
@@ -179,12 +171,9 @@ scr-chiapetta-rs-4305405,Chiapetta,Rio Grande do Sul,4305405,retransmissora,82,T
 scr-dona-francisca-rs-4306700,Dona Francisca,Rio Grande do Sul,4306700,plano_basico_tv_digital,88,NCIS,NCIS.us@BR,jmp2.uk,https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8
 scr-encantado-rs-4306809,Encantado,Rio Grande do Sul,4306809,retransmissora,88,O Encantador de Caes,OEncantadordeCaes.us@Brazil,jmp2.uk,https://jmp2.uk/plu-61099df8cee03b00074b2ecf.m3u8
 scr-irai-rs-4310504,Iraí,Rio Grande do Sul,4310504,retransmissora,88,Pluto TV Cine Inspiracao,PlutoTVCineInspiracao.us@BR,jmp2.uk,https://jmp2.uk/plu-5fa991b1f09e020007e78626.m3u8
-scr-irai-rs-4310504,Iraí,Rio Grande do Sul,4310504,retransmissora,88,TV Fronteira (480i),TVFronteira.br@SD,tvfronteira.brasilstream.com.br,https://tvfronteira.brasilstream.com.br/hls/tvfronteira/index.m3u8
 scr-nova-petropolis-rs-4313201,Nova Petrópolis,Rio Grande do Sul,4313201,retransmissora,82,TV+Pet,TVPlusPet.br@SD,stmv5.samcast.com.br,https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8
 scr-parai-rs-4314001,Paraí,Rio Grande do Sul,4314001,retransmissora,88,Cultura Para (720p),CulturaPara.br@SD,170.84.165.204,http://170.84.165.204/CANAL_21_HD/index.m3u8
 scr-parai-rs-4314001,Paraí,Rio Grande do Sul,4314001,retransmissora,88,RedeTV! Parana (1080p),RedeTVParana.br@SD,tv01.zas.media:1936,https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
-scr-parai-rs-4314001,Paraí,Rio Grande do Sul,4314001,retransmissora,88,TV Grao Para (720p),TVGraoPara.br@SD,video01.kshost.com.br:4443,https://video01.kshost.com.br:4443/moises3834/moises3834/playlist.m3u8
-scr-parai-rs-4314001,Paraí,Rio Grande do Sul,4314001,retransmissora,88,TV Paraense (720p),TVParaense.br@HD,video09.logicahost.com.br,https://video09.logicahost.com.br/tvparaense/tvparaense/playlist.m3u
 scr-parai-rs-4314001,Paraí,Rio Grande do Sul,4314001,retransmissora,88,TV Parana Turismo (720p) [Not 24/7],TVParanaTurismo.br@SD,200.189.113.201,http://200.189.113.201/hls/tve.m3u8
 scr-passo-fundo-rs-4314100,Passo Fundo,Rio Grande do Sul,4314100,comercial_publica_educativa,88,TV Passo Fundo (720p),TVPassoFundo.br@SD,5a57bda70564a.streamlock.net,https://5a57bda70564a.streamlock.net/tvpasso/tvpasso.sdp/playlist.m3u8
 scr-porto-alegre-rs-4314902,Porto Alegre,Rio Grande do Sul,4314902,comercial_publica_educativa,88,UniTV Porto Alegre (480p),UniTVPortoAlegre.br@SD,unitvaovivo.ufrgs.br:8080,http://unitvaovivo.ufrgs.br:8080/live.ogg
